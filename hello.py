@@ -1,0 +1,1 @@
+print("FDE day 1 completed")
